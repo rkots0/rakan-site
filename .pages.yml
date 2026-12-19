@@ -1,0 +1,161 @@
+# خانات لوحة التحكم (Pages CMS)
+media:
+  - name: photos
+    label: الصور
+    icon: Image01
+    input: public/photos
+    output: /photos
+    extensions: [jpg, jpeg, png, webp]
+    rename: random
+    maxsize: 5MB
+  - name: logos
+    label: الشعارات
+    icon: Image01
+    input: public/logos
+    output: /logos
+    extensions: [png, jpg, jpeg, webp]
+    rename: random
+    maxsize: 3MB
+  - name: videos
+    label: المقاطع
+    icon: Video01
+    input: public/videos
+    output: /videos
+    extensions: [mp4]
+    maxsize: 18MB
+
+settings:
+  content:
+    merge: true
+  commit:
+    templates:
+      update: 'تعديل من اللوحة: {path}'
+
+content:
+  - name: about
+    label: النبذة والمهارات
+    type: file
+    path: content/about.json
+    fields:
+      - { name: heading, label: العنوان الكبير, type: string, required: true, options: { maxlength: 60 } }
+      - { name: heading_mark, label: الجزء المظلل من العنوان, type: string, required: true, options: { maxlength: 24 } }
+      - { name: bio, label: النبذة, type: text, required: true, description: 'الأفضل 3 إلى 4 أسطر.', options: { maxlength: 420 } }
+      - name: skills
+        label: المهارات
+        type: object
+        list: { min: 1, max: 5, collapsible: { summary: '{title}' } }
+        fields:
+          - { name: title, label: العنوان, type: string, required: true, options: { maxlength: 30 } }
+          - { name: text, label: التفاصيل, type: text, required: true, options: { maxlength: 160 } }
+
+  - name: works
+    label: الأعمال
+    type: file
+    path: content/works.json
+    fields:
+      - name: works
+        label: الأعمال الستة
+        description: 'لازم تبقى 6. اسحب العمل عشان تغير ترتيبه، وبدّل محتواه عشان تغيره.'
+        type: object
+        list: { min: 6, max: 6, collapsible: { collapsed: true, summary: '{index}. {title}' } }
+        fields:
+          - { name: title, label: اسم العمل, type: string, required: true, options: { maxlength: 18 } }
+          - { name: kind, label: النوع أو العميل, type: string, description: 'مثل: إعلان تجاري، قهوة شفق', options: { maxlength: 20 } }
+          - { name: question, label: سؤال الفكرة, type: string, description: 'يطلع على ورقة الفكرة في الافتتاحية.', options: { maxlength: 24 } }
+          - { name: question_mark, label: الجزء المظلل من السؤال, type: string, required: true, options: { maxlength: 18 } }
+          - { name: text, label: الوصف, type: text, required: true, options: { maxlength: 200 } }
+          - { name: note, label: سطر النتيجة (اختياري), type: string, description: 'لو المشاهدات مدفوعة اكتب «ضمن حملة ممولة».', options: { maxlength: 60 } }
+          - { name: video, label: المقطع, type: file, required: true, description: 'MP4 بالطول 9:16 وأقل من 18 ميجا.', options: { media: videos, extensions: [mp4] } }
+          - { name: cover, label: صورة البطاقة (إذا بدلت المقطع), type: image, description: 'صورة بالطول من المقطع الجديد. إذا حطيتها تطلع بدل اللقطات المتحركة القديمة.', options: { media: photos } }
+          - { name: motion, label: اللقطات المتحركة, type: string, hidden: true }
+
+  - name: numbers
+    label: الأرقام والمتابعون
+    type: file
+    path: content/numbers.json
+    fields:
+      - { name: total, label: مجموع الإعلانات والتعاونات, type: number, required: true, description: 'عدد الأوراق في الرسم يتغير معه.' }
+      - { name: total_label, label: الكلام جنبه, type: string, required: true, options: { maxlength: 40 } }
+      - { name: repeat, label: عدد العملاء المتكررين, type: number, required: true }
+      - { name: repeat_label, label: الكلام جنبه, type: string, required: true, options: { maxlength: 40 } }
+      - { name: repeat_ads, label: مجموع إعلانات العملاء المتكررين, type: number, required: true, description: 'ما ينكتب في الموقع، يحدد كم ورقة تتلون.' }
+      - { name: top, label: إعلانات أكثر عميل, type: number, required: true }
+      - { name: top_label, label: الكلام جنبه, type: string, required: true, options: { maxlength: 40 } }
+      - { name: period, label: الفترة, type: string, description: 'مثل: من يوليو 2025 إلى ديسمبر 2026', options: { maxlength: 60 } }
+      - { name: tiktok, label: متابعو تيك توك, type: string, description: 'مثل: 57 ألف', options: { maxlength: 16 } }
+      - { name: snapchat, label: متابعو سناب, type: string, description: 'مثل: 10 آلاف', options: { maxlength: 16 } }
+
+  - name: brands
+    label: العلامات والتعاونات
+    type: file
+    path: content/brands.json
+    fields:
+      - { name: heading, label: العنوان, type: string, required: true, options: { maxlength: 30 } }
+      - name: photos
+        label: الصورتان
+        type: object
+        list: { min: 2, max: 2, collapsible: { summary: '{title}' } }
+        fields:
+          - { name: image, label: الصورة, type: image, required: true, options: { media: photos } }
+          - { name: title, label: العنوان, type: string, required: true, options: { maxlength: 36 } }
+          - { name: text, label: الوصف, type: string, options: { maxlength: 80 } }
+          - { name: alt, label: وصف الصورة للمكفوفين وقوقل, type: string, options: { maxlength: 120 } }
+      - name: logos
+        label: الشعارات
+        description: 'ارفع الشعار بخلفية شفافة أو بيضاء، ولونه ومقاسه ينضبطون لحالهم.'
+        type: object
+        list: { min: 3, max: 16, collapsible: { collapsed: true, summary: '{name}' } }
+        fields:
+          - { name: name, label: اسم العلامة, type: string, required: true, options: { maxlength: 40 } }
+          - { name: image, label: الشعار, type: image, required: true, options: { media: logos } }
+
+  - name: contact
+    label: التواصل
+    type: file
+    path: content/contact.json
+    fields:
+      - { name: line1, label: العنوان، السطر الأول, type: string, required: true, options: { maxlength: 20 } }
+      - { name: line2, label: العنوان، السطر الثاني, type: string, required: true, options: { maxlength: 20 } }
+      - name: whatsapp
+        label: رقم الواتساب
+        type: string
+        required: true
+        description: 'يبدأ بـ 966 وبدون + أو مسافات.'
+        pattern: { regex: '^966[0-9]{9}$', message: 'اكتبه مثل 9665XXXXXXXX' }
+      - name: links
+        label: الحسابات
+        type: object
+        list: { min: 0, max: 8, collapsible: { summary: '{type}' } }
+        fields:
+          - name: type
+            label: المنصة
+            type: select
+            required: true
+            options:
+              values:
+                - { value: tiktok, label: تيك توك }
+                - { value: snapchat, label: سناب }
+                - { value: instagram, label: انستقرام }
+                - { value: youtube, label: يوتيوب }
+                - { value: telegram, label: تيليجرام }
+                - { value: linkedin, label: لينكدإن }
+                - { value: x, label: إكس }
+                - { value: email, label: إيميل }
+          - { name: url, label: الرابط أو الإيميل, type: string, required: true, pattern: { regex: '^(https://\S+|[^\s@]+@[^\s@]+\.[^\s@]+)$', message: 'الرابط يبدأ بـ https:// أو اكتب إيميل' } }
+      - { name: form_label, label: عنوان الورقة, type: string, required: true, options: { maxlength: 24 } }
+      - { name: form_placeholder, label: الكلام الباهت داخلها, type: string, required: true, options: { maxlength: 30 } }
+      - { name: form_button, label: الزر, type: string, required: true, options: { maxlength: 24 } }
+
+  - name: site
+    label: عناوين عامة
+    type: file
+    path: content/site.json
+    fields:
+      - { name: brand, label: الاسم في أعلى الصفحة, type: string, required: true, options: { maxlength: 12 } }
+      - { name: tagline, label: السطر جنبه, type: string, required: true, options: { maxlength: 34 } }
+      - { name: contact_link, label: رابط التواصل فوق, type: string, required: true, options: { maxlength: 14 } }
+      - { name: works_button, label: زر الافتتاحية, type: string, required: true, options: { maxlength: 18 } }
+      - { name: works_heading, label: عنوان الأعمال, type: string, required: true, options: { maxlength: 22 } }
+      - { name: footer, label: آخر الصفحة, type: string, required: true, options: { maxlength: 40 } }
+      - { name: title, label: اسم الموقع في المتصفح وقوقل, type: string, required: true, options: { maxlength: 60 } }
+      - { name: description, label: وصف الموقع في قوقل, type: text, required: true, options: { maxlength: 160 } }
