@@ -1,0 +1,70 @@
+{
+  "works": [
+    {
+      "title": "كبسولة الزمن",
+      "kind": "عمل مستقل",
+      "question": "صندوق من",
+      "question_mark": "1938؟",
+      "text": "كبسولة دفنوها في 1938 لأهل المستقبل، وموعدها حي المستقبل بالمجمعة. فكرة مستقلة لافتتاح آور، وليست إعلاناً رسمياً.",
+      "note": "",
+      "video": "/videos/time-capsule.mp4",
+      "cover": "",
+      "motion": "/covers/time-capsule.webp"
+    },
+    {
+      "title": "تشويقي",
+      "kind": "قهوة شفق",
+      "question": "وش يخليه",
+      "question_mark": "مختلف؟",
+      "text": "إعلان تشويقي لرحلة شفق لمزارع البن السعودي.",
+      "note": "",
+      "video": "/videos/teaser.mp4",
+      "cover": "",
+      "motion": "/covers/teaser.webp"
+    },
+    {
+      "title": "قصة شفق",
+      "kind": "قهوة شفق",
+      "question": "كيف بدأت",
+      "question_mark": "القصة؟",
+      "text": "من أول فرع إلى إعلان الرابع. الفكرة والسكربت والإنتاج والمونتاج والموشن علي.",
+      "note": "",
+      "video": "/videos/shafaq-story.mp4",
+      "cover": "",
+      "motion": "/covers/shafaq-story.webp"
+    },
+    {
+      "title": "بلات × ركوتس",
+      "kind": "تعاون تجاري",
+      "question": "وش يصير لو أطبخه",
+      "question_mark": "أنا؟",
+      "text": "حملة كاملة لوجبة «بلات جريلد»، وأنا وجهها الإعلامي. هنا دخلت المطبخ وجهزتها بنفسي.",
+      "note": "",
+      "video": "/videos/plat.mp4",
+      "cover": "",
+      "motion": "/covers/plat.webp"
+    },
+    {
+      "title": "طعم السعودية",
+      "kind": "المراعي",
+      "question": "وش",
+      "question_mark": "طعم السعودية؟",
+      "text": "من المجمعة إلى الرياض، في تجربة المراعي مع الشيف هشام باعشن.",
+      "note": "8.7 مليون مشاهدة ضمن حملة ممولة",
+      "video": "/videos/almarai.mp4",
+      "cover": "",
+      "motion": "/covers/almarai.webp"
+    },
+    {
+      "title": "الإمداد العصري",
+      "kind": "إعلان تجاري",
+      "question": "وش ناقص",
+      "question_mark": "ركن قهوتك؟",
+      "text": "عروض نهاية العام لعشاق القهوة، وأنا أقدّمها قدام الكاميرا.",
+      "note": "",
+      "video": "/videos/emdad.mp4",
+      "cover": "",
+      "motion": "/covers/emdad.webp"
+    }
+  ]
+}

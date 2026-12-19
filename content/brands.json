@@ -1,0 +1,59 @@
+{
+  "heading": "علامات اشتغلت معها",
+  "photos": [
+    {
+      "image": "/photos/plat-poster.jpg",
+      "title": "بلات × ركوتس",
+      "text": "حملة كاملة لوجبة «بلات جريلد»، وأنا وجهها الإعلامي",
+      "alt": "راكان يمسك برقر بلات جريلد في بوستر الحملة"
+    },
+    {
+      "image": "/photos/chef-hisham.jpg",
+      "title": "الشيف هشام باعشن والمراعي",
+      "text": "تعاون في تجربة «طعم السعودية»",
+      "alt": "راكان مع الشيف هشام باعشن"
+    }
+  ],
+  "logos": [
+    {
+      "name": "المراعي",
+      "image": "/logos/almarai.png"
+    },
+    {
+      "name": "بوما",
+      "image": "/logos/puma.png"
+    },
+    {
+      "name": "الخزف السعودي",
+      "image": "/logos/saudi-ceramics.png"
+    },
+    {
+      "name": "بلات",
+      "image": "/logos/plat.png"
+    },
+    {
+      "name": "تاسومة",
+      "image": "/logos/tasooma.png"
+    },
+    {
+      "name": "رولز تشوكليت",
+      "image": "/logos/rols.png"
+    },
+    {
+      "name": "الإمداد العصري",
+      "image": "/logos/emdad.png"
+    },
+    {
+      "name": "لافيرن",
+      "image": "/logos/laverne.png"
+    },
+    {
+      "name": "فطيرة الفلافل",
+      "image": "/logos/falafel-pie.png"
+    },
+    {
+      "name": "فلافل ثمار",
+      "image": "/logos/falafel-thimar.png"
+    }
+  ]
+}

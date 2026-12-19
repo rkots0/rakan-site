@@ -1,0 +1,30 @@
+{
+  "line1": "عندك فكرة؟",
+  "line2": "نطلعها قصة.",
+  "whatsapp": "966582613633",
+  "form_label": "اكتب فكرتك",
+  "form_placeholder": "ولو سطر واحد",
+  "form_button": "أرسلها بالواتساب",
+  "links": [
+    {
+      "type": "tiktok",
+      "url": "https://www.tiktok.com/@rcm_"
+    },
+    {
+      "type": "snapchat",
+      "url": "https://www.snapchat.com/add/rkots0"
+    },
+    {
+      "type": "instagram",
+      "url": "https://www.instagram.com/rkots0"
+    },
+    {
+      "type": "youtube",
+      "url": "https://www.youtube.com/@rkots0"
+    },
+    {
+      "type": "telegram",
+      "url": "https://t.me/rkots0"
+    }
+  ]
+}
