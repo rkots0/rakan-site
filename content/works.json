@@ -12,6 +12,17 @@
       "motion": "/covers/time-capsule.webp"
     },
     {
+      "title": "افتتاح الرومانسية",
+      "kind": "تعاون تجاري",
+      "question": "وش جديد",
+      "question_mark": "المجمعة؟",
+      "text": "إعلان افتتاح الفرع 62 للرومانسية في المجمعة، وأنا أقدّمه قدام الكاميرا.",
+      "note": "",
+      "video": "/videos/romansiah.mp4",
+      "cover": "",
+      "motion": "/covers/romansiah.webp"
+    },
+    {
       "title": "تشويقي",
       "kind": "قهوة شفق",
       "question": "وش يخليه",
@@ -54,17 +65,6 @@
       "video": "/videos/almarai.mp4",
       "cover": "",
       "motion": "/covers/almarai.webp"
-    },
-    {
-      "title": "الإمداد العصري",
-      "kind": "إعلان تجاري",
-      "question": "وش ناقص",
-      "question_mark": "ركن قهوتك؟",
-      "text": "عروض نهاية العام لعشاق القهوة، وأنا أقدّمها قدام الكاميرا.",
-      "note": "",
-      "video": "/videos/emdad.mp4",
-      "cover": "",
-      "motion": "/covers/emdad.webp"
     }
   ]
 }
